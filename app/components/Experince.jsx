@@ -30,7 +30,7 @@ function Experience() {
       icon: <FaBriefcase size={40} />,
       count: 16,
       suffix: "+",
-      label: "Moths of Experience",
+      label: "Months of Experience",
       color: "text-purple-400",
       border: "group-hover:border-purple-500/50",
       shadow: "shadow-purple-500/20",

@@ -11,6 +11,9 @@ import {
 } from "react-icons/si";
 import Image from "next/image";
 import { PlaywrightSVG } from "./svg";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+import { useEffect } from "react";
 
 const About = () => {
   const containerRef = useRef(null);
@@ -26,6 +29,15 @@ const About = () => {
     { label: "Projects Completed", value: "20+" },
     { label: "Happy Clients", value: "10+" },
   ];
+  gsap.registerPlugin(ScrollTrigger);
+
+  useEffect(() => {
+    gsap.to(".box", {
+      delay: 0.5,
+      duration: 1,
+      x: 100,
+    });
+  }, []);
 
   const skills = [
     { name: "React", icon: SiReact, color: "text-cyan-400" },
@@ -147,7 +159,7 @@ const About = () => {
 
           {/* Tech Stack Icons */}
           <div className="mb-10">
-            <h3 className="text-sm font-semibold text-gray-400 uppercase tracking-widest mb-4">
+            <h3 className="box text-sm font-semibold text-gray-400 uppercase tracking-widest mb-4">
               Tech Stack
             </h3>
             <div className="flex flex-wrap gap-4">
